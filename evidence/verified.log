@@ -1,0 +1,23 @@
+2026-12-29T09:25:08+08:00 Windows 10.0.19045 Python 3.13.3 Playwright 1.59.0 Pillow 12.3.0
+node -v v22.23.1
+node serve.mjs
+listening /reference/index.html
+Chromium 161.0.8219.4
+resources [['index.html', 200, 'text/html; charset=utf-8'], ['tide.css', 200, 'text/css; charset=utf-8'], ['tide.js', 200, 'text/javascript; charset=utf-8']]
+offline True
+paths 77 initial [0, 0.0, 90]
+frozen 650ms [200, 180.0, 120]
+wrong target 181°
+NEGATIVE rejected (assertion failure)
+reverse [100, 90.0, 114]
+drop0 covered (223, 89, 69)
+frames / dots 15 345 maxOpacityError 5.185185187051022e-07 maxPositionError 4.43961293735052e-13
+loop off during second lap 8 31 暂停
+frozen 650ms [1, 0.9, 91]
+wrap, stop, replay, reset, single-step, resume control PASS
+mobile controls PASS
+console & exceptions [] nonlocal requests []
+server exit 0 
+2026-12-29T09:25:22+08:00 PASS
+
+exit=0
